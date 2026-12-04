@@ -1,205 +1,205 @@
 {
-  "last_updated": "2026-11-27 21:46:41",
+  "last_updated": "2026-12-04 21:18:54",
   "currencies_analyzed": 25,
   "fair_value_summary": [
     {
       "Currency": "COP",
       "Current_Rate": 3130.71,
-      "Fair_Value": 4410.935599841627,
-      "Residual_%": -40.89250041816798,
-      "R_Squared": 0.6070365528524071,
+      "Fair_Value": 4386.199691360125,
+      "Residual_%": -40.10239502733007,
+      "R_Squared": 0.6144272830651449,
       "Num_Predictors": 9
     },
     {
       "Currency": "HUF",
       "Current_Rate": 328.43,
-      "Fair_Value": 404.6739581137016,
-      "Residual_%": -23.21467530788953,
-      "R_Squared": 0.637574943909343,
+      "Fair_Value": 402.9197660303013,
+      "Residual_%": -22.68056085933114,
+      "R_Squared": 0.6402456271514572,
       "Num_Predictors": 9
     },
     {
       "Currency": "KRW",
       "Current_Rate": 1325.28,
-      "Fair_Value": 1570.9393269267066,
-      "Residual_%": -18.53640943247515,
-      "R_Squared": 0.8309776175836149,
-      "Num_Predictors": 8
+      "Fair_Value": 1565.82879654266,
+      "Residual_%": -18.150790515412595,
+      "R_Squared": 0.8337266266437181,
+      "Num_Predictors": 9
     },
     {
       "Currency": "NOK",
       "Current_Rate": 9.3444,
-      "Fair_Value": 10.785627509765067,
-      "Residual_%": -15.423435531067453,
-      "R_Squared": 0.5692201443744019,
+      "Fair_Value": 10.795926838480373,
+      "Residual_%": -15.533654793035106,
+      "R_Squared": 0.5276033054011706,
       "Num_Predictors": 4
     },
     {
       "Currency": "ZAR",
       "Current_Rate": 16.6291,
-      "Fair_Value": 19.159461344680565,
-      "Residual_%": -15.216465982407732,
-      "R_Squared": 0.7174957553266715,
+      "Fair_Value": 19.154625809677782,
+      "Residual_%": -15.187387228880581,
+      "R_Squared": 0.6977487050002772,
       "Num_Predictors": 5
     },
     {
       "Currency": "JPY",
       "Current_Rate": 157.45,
-      "Fair_Value": 179.4598261171919,
-      "Residual_%": -13.978930528543614,
-      "R_Squared": 0.9066920920627961,
+      "Fair_Value": 179.1183609101578,
+      "Residual_%": -13.762058374187244,
+      "R_Squared": 0.9043434265179234,
       "Num_Predictors": 8
     },
     {
       "Currency": "TRY",
       "Current_Rate": 49.763,
-      "Fair_Value": 54.16369804176141,
-      "Residual_%": -8.843313388986616,
-      "R_Squared": 0.9653346444429218,
+      "Fair_Value": 54.06480677540472,
+      "Residual_%": -8.644588902205898,
+      "R_Squared": 0.9657419432346256,
       "Num_Predictors": 7
     },
     {
       "Currency": "CLP",
       "Current_Rate": 994.76,
-      "Fair_Value": 1080.9617818507077,
-      "Residual_%": -8.66558585495071,
-      "R_Squared": 0.8585883490659503,
+      "Fair_Value": 1076.8595407515131,
+      "Residual_%": -8.2532008475927,
+      "R_Squared": 0.8533905940402966,
       "Num_Predictors": 9
     },
     {
       "Currency": "PEN",
       "Current_Rate": 3.4458,
-      "Fair_Value": 3.6924963289937422,
-      "Residual_%": -7.159333942589298,
-      "R_Squared": 0.26735625892639747,
+      "Fair_Value": 3.6964584600940675,
+      "Residual_%": -7.2743183032697,
+      "R_Squared": 0.2563177317465746,
       "Num_Predictors": 2
     },
     {
       "Currency": "SEK",
       "Current_Rate": 9.9558,
-      "Fair_Value": 10.647662455386591,
-      "Residual_%": -6.949340639492467,
-      "R_Squared": 0.49940616901333634,
+      "Fair_Value": 10.635426163794971,
+      "Residual_%": -6.826434478343993,
+      "R_Squared": 0.46431929014760154,
       "Num_Predictors": 4
     },
     {
       "Currency": "THB",
       "Current_Rate": 33.805,
-      "Fair_Value": 36.004116562461505,
-      "Residual_%": -6.505299696676542,
-      "R_Squared": 0.6085782263343684,
+      "Fair_Value": 35.94968955469465,
+      "Residual_%": -6.344296863465909,
+      "R_Squared": 0.6061938842234195,
       "Num_Predictors": 6
     },
     {
       "Currency": "SGD",
       "Current_Rate": 1.2806,
-      "Fair_Value": 1.348400985507246,
-      "Residual_%": -5.294470209842739,
-      "R_Squared": -0.00014523684690215255,
+      "Fair_Value": 1.3477078397212543,
+      "Residual_%": -5.240343567175882,
+      "R_Squared": -0.001301490984145115,
       "Num_Predictors": 0
-    },
-    {
-      "Currency": "CHF",
-      "Current_Rate": 0.82615,
-      "Fair_Value": 0.8553045447024207,
-      "Residual_%": -3.5289650429607975,
-      "R_Squared": 0.597000507274229,
-      "Num_Predictors": 1
     },
     {
       "Currency": "AUD",
       "Current_Rate": 1.4236,
-      "Fair_Value": 1.471307741135668,
-      "Residual_%": -3.351204069659182,
-      "R_Squared": 0.19611267615307149,
+      "Fair_Value": 1.4749736181690523,
+      "Residual_%": -3.6087115881604586,
+      "R_Squared": 0.1859598974985054,
+      "Num_Predictors": 1
+    },
+    {
+      "Currency": "CHF",
+      "Current_Rate": 0.82615,
+      "Fair_Value": 0.853744236967906,
+      "Residual_%": -3.340100099002115,
+      "R_Squared": 0.6010368178073906,
       "Num_Predictors": 1
     },
     {
       "Currency": "GBP",
       "Current_Rate": 0.7492,
-      "Fair_Value": 0.7727761507246378,
-      "Residual_%": -3.146843396241032,
-      "R_Squared": -7.699279224171462e-06,
+      "Fair_Value": 0.7727170847851336,
+      "Residual_%": -3.1389595281812053,
+      "R_Squared": -6.123290383630575e-07,
       "Num_Predictors": 0
     },
     {
       "Currency": "INR",
       "Current_Rate": 95.18,
-      "Fair_Value": 98.10885580313685,
-      "Residual_%": -3.077175670452659,
-      "R_Squared": 0.9432462163192296,
+      "Fair_Value": 97.96526116997198,
+      "Residual_%": -2.926309277129622,
+      "R_Squared": 0.9445088474499691,
       "Num_Predictors": 6
     },
     {
       "Currency": "CZK",
       "Current_Rate": 21.781,
-      "Fair_Value": 22.208115369035518,
-      "Residual_%": -1.9609539003513117,
-      "R_Squared": 0.4034362662777795,
+      "Fair_Value": 22.164126539787382,
+      "Residual_%": -1.7589942600770558,
+      "R_Squared": 0.3826087726513572,
       "Num_Predictors": 4
     },
     {
       "Currency": "EUR",
       "Current_Rate": 0.89381,
-      "Fair_Value": 0.8916082492753623,
-      "Residual_%": 0.24633319437438445,
-      "R_Squared": -0.0011709190007662684,
+      "Fair_Value": 0.8916637630662022,
+      "Residual_%": 0.24012227809017406,
+      "R_Squared": -0.0019356720133811844,
       "Num_Predictors": 0
     },
     {
       "Currency": "PLN",
       "Current_Rate": 3.9362,
-      "Fair_Value": 3.921383051212538,
-      "Residual_%": 0.3764277421742313,
-      "R_Squared": 0.15472908702392962,
+      "Fair_Value": 3.9237706436692346,
+      "Residual_%": 0.3157704468971435,
+      "R_Squared": 0.16910558079513593,
       "Num_Predictors": 2
     },
     {
       "Currency": "PHP",
       "Current_Rate": 63.944,
-      "Fair_Value": 63.64075299747867,
-      "Residual_%": 0.474238400039615,
-      "R_Squared": 0.9106419655420751,
+      "Fair_Value": 63.57412580532822,
+      "Residual_%": 0.578434559414144,
+      "R_Squared": 0.9066232345708897,
       "Num_Predictors": 6
     },
     {
       "Currency": "BRL",
       "Current_Rate": 5.5884,
-      "Fair_Value": 5.546397116764895,
-      "Residual_%": 0.7516083894335535,
-      "R_Squared": 0.809726681370406,
+      "Fair_Value": 5.5400619435250285,
+      "Residual_%": 0.864971306187309,
+      "R_Squared": 0.8069885154577077,
       "Num_Predictors": 2
     },
     {
       "Currency": "IDR",
       "Current_Rate": 18162.0,
-      "Fair_Value": 17766.309445896753,
-      "Residual_%": 2.1786728009208596,
-      "R_Squared": 0.9008624832289706,
+      "Fair_Value": 17743.336015640896,
+      "Residual_%": 2.3051645433272974,
+      "R_Squared": 0.9120406999860734,
       "Num_Predictors": 9
     },
     {
       "Currency": "NZD",
       "Current_Rate": 1.7604,
-      "Fair_Value": 1.6912356004673126,
-      "Residual_%": 3.9289024956082357,
-      "R_Squared": 0.5132549936481381,
+      "Fair_Value": 1.6947542794472354,
+      "Residual_%": 3.7290229807296362,
+      "R_Squared": 0.47938039827895607,
       "Num_Predictors": 1
     },
     {
       "Currency": "CAD",
       "Current_Rate": 1.4028,
-      "Fair_Value": 1.331560463768116,
-      "Residual_%": 5.078381539199035,
-      "R_Squared": -0.0005473702825464777,
+      "Fair_Value": 1.3321975029036006,
+      "Residual_%": 5.032969567750173,
+      "R_Squared": -0.00413169341772468,
       "Num_Predictors": 0
     },
     {
       "Currency": "MXN",
       "Current_Rate": 18.6155,
-      "Fair_Value": 17.462711970703484,
-      "Residual_%": 6.192624583258663,
-      "R_Squared": 0.6090863008746109,
+      "Fair_Value": 17.454637436208575,
+      "Residual_%": 6.235999912929686,
+      "R_Squared": 0.6193700064521706,
       "Num_Predictors": 4
     }
   ],
